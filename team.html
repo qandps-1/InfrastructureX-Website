@@ -19,6 +19,14 @@
         .headshot-placeholder {
             background: linear-gradient(135deg, #2c3e5c 0%, #16233F 100%);
         }
+        /* Portrait studio shot cropped into the square team card; keep the face fully in frame. */
+        .headshot-bob {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 15%;
+            display: block;
+        }
         .bio-btn {
             background: rgba(0,0,0,0.85);
         }
@@ -63,7 +71,7 @@
 
             <div class="text-center">
                 <div class="relative rounded-xl overflow-hidden aspect-square mb-3">
-                    <div class="absolute inset-0 bg-cover bg-center" style="background-image:url('headshot-bob.jpg');"></div>
+                    <img src="headshot-bob.jpg" alt="Robert Smith" class="headshot-bob absolute inset-0">
                     <a href="bios.html#robert-smith" class="bio-btn absolute bottom-3 left-1/2 -translate-x-1/2 text-white text-xs font-medium px-4 py-1.5 rounded-full">Bio</a>
                 </div>
                 <h3 class="font-semibold">Robert Smith</h3>

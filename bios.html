@@ -10,6 +10,14 @@
         body { font-family: 'Inter', system-ui, sans-serif; }
         .heading { font-family: 'Playfair Display', sans-serif; }
         .headshot-placeholder { background: linear-gradient(135deg, #2c3e5c 0%, #16233F 100%); }
+        /* Portrait studio shot cropped into the square bio frame; keep the face fully in frame. */
+        .headshot-bob {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 15%;
+            display: block;
+        }
         /* scroll offset so fixed nav doesn't cover the anchor target */
         .bio-anchor { scroll-margin-top: 110px; }
     </style>
@@ -58,7 +66,9 @@
         <!-- Robert (Bob) Smith -->
         <div id="robert-smith" class="bio-anchor grid md:grid-cols-12 gap-10 items-start">
             <div class="md:col-span-4 lg:col-span-3">
-                <div class="rounded-2xl overflow-hidden aspect-square" style="background-image:url('headshot-bob.jpg'); background-size:cover; background-position:center;"></div>
+                <div class="rounded-2xl overflow-hidden aspect-square">
+                    <img src="headshot-bob.jpg" alt="Bob Smith" class="headshot-bob">
+                </div>
                 <h3 class="text-xl font-semibold mt-4 text-center">Bob Smith</h3>
                 <p class="text-[#3B69BF] font-medium text-center">Founder / CEO</p>
             </div>
